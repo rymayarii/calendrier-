@@ -1,0 +1,102 @@
+.app-container {
+  padding: 30px;
+  background: #f0f4ff;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.app-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #0d6efd;
+  margin-bottom: 20px;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+/* Toolbar */
+.rbc-toolbar {
+  background: #0d6efd;
+  padding: 12px 20px;
+  border-radius: 12px;
+  color: white;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.rbc-toolbar button {
+  background: white;
+  color: #0d6efd;
+  border-radius: 8px;
+  padding: 6px 16px;
+  border: none;
+  font-weight: bold;
+  margin: 0 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.rbc-toolbar button:hover {
+  background: #e2e6ea;
+  transform: translateY(-2px);
+}
+
+.rbc-toolbar-label {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+/* Calendrier */
+.rbc-header {
+  background: #0d6efd;
+  color: #fff;
+  font-weight: 600;
+  padding: 10px;
+  text-align: center;
+  border-right: 1px solid #fff;
+}
+
+.rbc-header:last-child {
+  border-right: none;
+}
+
+.rbc-date-cell {
+  font-weight: bold;
+  color: #084298;
+  padding: 5px;
+}
+
+.rbc-today {
+  background: rgba(13,110,253,0.1);
+  border-radius: 5px;
+}
+
+.rbc-month-view {
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 1200px;
+}
+
+.rbc-event {
+  color: #fff !important;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.rbc-event:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
